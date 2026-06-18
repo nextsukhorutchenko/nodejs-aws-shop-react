@@ -1,9 +1,9 @@
 const API_PATHS = {
-  product: "https://5y1h93nifb.execute-api.eu-west-1.amazonaws.com/prod",
+  product: "http://nextsukhorutchenko-bff-api-prod.eu-west-1.elasticbeanstalk.com/product",
   order: "https://.execute-api.eu-west-1.amazonaws.com/prod",
   import: "https://qsutnud80j.execute-api.eu-west-1.amazonaws.com/prod",
-  bff: "https://.execute-api.eu-west-1.amazonaws.com/prod",
-  cart: "http://nextsukhorutchenko-cart-api-prod.eu-west-1.elasticbeanstalk.com",
+  bff: "http://nextsukhorutchenko-bff-api-prod.eu-west-1.elasticbeanstalk.com",
+  cart: "http://nextsukhorutchenko-bff-api-prod.eu-west-1.elasticbeanstalk.com/cart",
 };
 
 export default API_PATHS;
